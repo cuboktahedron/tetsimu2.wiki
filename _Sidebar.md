@@ -1,2 +1,3 @@
-[[Simuモード]]
-[[Editモード]]
+## Mode
+- [[Simu]]
+- [[Edit]]
