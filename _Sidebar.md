@@ -1,3 +1,5 @@
+## [[Home]]
+
 ## Mode
 - [[Simu]]
 - [[Edit]]
