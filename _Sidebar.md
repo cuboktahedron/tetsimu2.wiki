@@ -3,3 +3,4 @@
 ## Mode
 - [[Simu]]
 - [[Edit]]
+- [[Replay]]
