@@ -33,6 +33,9 @@
 ### Offset range
 相殺が当たる範囲です。
 
+### Simulator type
+シミュレーターの動作タイプです。
+
 ## Other
 
 ### Pass all to simu
