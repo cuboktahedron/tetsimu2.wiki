@@ -85,8 +85,9 @@
 ### Tap Contrller
 タッチデバイスを使用している際のコントローラーのタイプを選択します。
 
-## External(tetsimu2 hub)
-外部連携設定を行います。
+## External
+外部のプロセスと通信するための設定を行います。  
+この機能を利用する際は別途 [tetsimu2 hub](https://github.com/cuboktahedron/tetsimu2_hub/releases) のDLが必要です。
 
 ### host
 通信先のホストまたはIPアドレスを指定します。
