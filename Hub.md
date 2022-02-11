@@ -8,7 +8,7 @@
 ## Analyze
 
 solution-finderを使用して現在のフィールドとネクストからPerfectClearの探索が行えます。  
-Analyzeを押すと以下で指定した設定でPerfectClearの探索を行います。  
+Analyzeボタンを押すと以下で指定した設定でPerfectClearの探索を行います。  
 ※結果はsolution-finderをインストール先のoutput ディレクトリの配下に出力されます。
 
 - Clear line
@@ -27,5 +27,5 @@ Analyzeを押すと以下で指定した設定でPerfectClearの探索を行い�
 
 ## Tutor
 
-  Startを押すと、Tutorとの連携が始まり、現在のフィールド、ネクストを元に次の手が示されます。  
-  連携を止めるときは、Stopを押してください。
+  Startボタンを押すと、Tutorとの連携が始まり、現在のフィールド、ネクストを元に次の手が示されます。  
+  連携を止めるときは、Stopボタンを押してください。
