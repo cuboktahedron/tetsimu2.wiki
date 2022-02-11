@@ -87,7 +87,8 @@
 
 ## External
 外部のプロセスと通信するための設定を行います。  
-この機能を利用する際は別途 [tetsimu2 hub](https://github.com/cuboktahedron/tetsimu2_hub/releases) のDLが必要です。
+この機能を利用する際は別途 [tetsimu2 hub](https://github.com/cuboktahedron/tetsimu2_hub/releases) のDLが必要です。  
+以下の設定を行った後は、[[Hub]] 機能が利用できるようになります。
 
 ### host
 通信先のホストまたはIPアドレスを指定します。
