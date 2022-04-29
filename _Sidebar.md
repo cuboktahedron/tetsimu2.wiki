@@ -1,6 +1,6 @@
 ## [[Home]]
 
 ## Mode
-- [[Simu]]
+- [[Play]]
 - [[Edit]]
 - [[Replay]]
